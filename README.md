@@ -1,10 +1,10 @@
-<p align="center"><img src="poze/antet.png" alt="ID6 Studio: aplicații gratuite pentru BMW cu iDrive 6" width="100%"></p>
+<p align="center"><img src="poze/antet.png" alt="ID6 Studio: aplicații gratuite pentru BMW cu iDrive 5 și iDrive 6" width="100%"></p>
 
 **Română** | [English](README.en.md)
 
 <p align="center"><a href="https://www.tiktok.com/@andrei_scornea"><img src="poze/tiktok.png" alt="TikTok: andrei_scornea" height="44"></a></p>
 
-ID6 Studio pune aplicații noi în meniul **My Vehicle** al unui BMW cu iDrive 6 (navigație NBT Evo): turbo, temperaturi, cutia
+ID6 Studio pune aplicații noi în meniul **My Vehicle** al unui BMW cu iDrive 5 sau iDrive 6 (navigație NBT Evo): turbo, temperaturi, cutia
 automată, DPF, injectoare, cronometru de accelerație, dyno, G-meter. Le instalezi de pe un laptop cu Windows, prin cablul ENET. E gratuit.
 
 <p align="center"><img src="poze/demo.gif" alt="Turbo Check, Drag Timer, G-meter și Dyno, în modul demo" width="100%"></p>
@@ -18,7 +18,7 @@ instalezi nimic pe laptop.
 
 ## Ce îți trebuie
 
-- BMW cu navigație **NBT Evo** și **iDrive 6**, cu ecran de cel puțin 1280×480.
+- BMW cu navigație **NBT Evo** și **iDrive 5 sau iDrive 6**, cu ecran de cel puțin 1280×480.
 - Laptop cu Windows 10 sau 11 și cablu **OBD → ENET**. Adaptoarele OBD pe WiFi sau Bluetooth nu merg.
 - **SSH deschis pe navigație.** ID6 Studio nu îl deschide. O faci cu uneltele altor autori,
   [TurboCode ENET Tool](https://turbocode.shop/bmw-remote-enet-tool/) și [Bavarian SSH Client](https://ssh.bavarian-aa.uk/).
@@ -90,7 +90,10 @@ Programul e în **română și în engleză**: butonul RO / EN de sus. Aplicați
 
 ## Pe ce merge
 
-**Navigații.** Studio știe 25 de versiuni de firmware, din 2017 până în 2024. Pe 13 dintre ele, aplicațiile iDriveDeck sunt confirmate pe mașini;
+**Navigații.** Pe NBT Evo, iDrive 5 și iDrive 6 au același firmware, iar din codare se alege doar cum arată meniurile. Aplicațiile sunt deci
+aceleași pe amândouă. NBT Evo mai vechi, cu iDrive 4 (`NBTevo_A` până la `NBTevo_E`), are alt program și nu merge.
+
+Studio știe 25 de versiuni de firmware, din 2017 până în 2024. Pe 13 dintre ele, aplicațiile iDriveDeck sunt confirmate pe mașini;
 la celelalte 12 funcțiile de care au nevoie aplicațiile sunt aceleași, dar nu e niciun raport de pe o mașină. Pe o versiune necunoscută, Studio
 compară singur funcțiile înainte să instaleze.
 

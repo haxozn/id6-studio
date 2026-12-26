@@ -1,10 +1,10 @@
-<p align="center"><img src="poze/en/antet.png" alt="ID6 Studio: free apps for BMWs with iDrive 6" width="100%"></p>
+<p align="center"><img src="poze/en/antet.png" alt="ID6 Studio: free apps for BMWs with iDrive 5 and iDrive 6" width="100%"></p>
 
 [Română](README.md) | **English**
 
 <p align="center"><a href="https://www.tiktok.com/@andrei_scornea"><img src="poze/tiktok.png" alt="TikTok: andrei_scornea" height="44"></a></p>
 
-ID6 Studio adds new apps to the **My Vehicle** menu of a BMW with iDrive 6 (NBT Evo head unit): turbo, temperatures, automatic
+ID6 Studio adds new apps to the **My Vehicle** menu of a BMW with iDrive 5 or iDrive 6 (NBT Evo head unit): turbo, temperatures, automatic
 gearbox, DPF, injectors, drag timer, dyno, G-meter. You install them from a Windows laptop over an ENET cable. It is free.
 
 <p align="center"><img src="poze/en/demo.gif" alt="Turbo Check, Drag Timer, G-meter and Dyno in demo mode" width="100%"></p>
@@ -18,7 +18,7 @@ nothing to install on the laptop.
 
 ## What you need
 
-- A BMW with an **NBT Evo** head unit and **iDrive 6**, with a screen of at least 1280×480.
+- A BMW with an **NBT Evo** head unit and **iDrive 5 or iDrive 6**, with a screen of at least 1280×480.
 - A laptop with Windows 10 or 11 and an **OBD → ENET** cable. WiFi and Bluetooth OBD adapters do not work.
 - **SSH opened on the head unit.** ID6 Studio does not open it. You do that with tools by other authors,
   [TurboCode ENET Tool](https://turbocode.shop/bmw-remote-enet-tool/) and [Bavarian SSH Client](https://ssh.bavarian-aa.uk/).
@@ -89,7 +89,10 @@ The program is in **English and Romanian**: the RO / EN button at the top. The i
 
 ## What it works on
 
-**Head units.** ID6 Studio knows 25 firmware versions, from 2017 to 2024. On 13 of them the iDriveDeck apps are confirmed in cars; on the other 12
+**Head units.** On the NBT Evo, iDrive 5 and iDrive 6 share one firmware, and coding only picks how the menus look. So the apps are the same
+on both. Older NBT Evo units with iDrive 4 (`NBTevo_A` to `NBTevo_E`) run a different program and do not work.
+
+ID6 Studio knows 25 firmware versions, from 2017 to 2024. On 13 of them the iDriveDeck apps are confirmed in cars; on the other 12
 the functions the apps need are the same, but nobody has reported from a car yet. On an unknown version it compares the functions by itself
 before installing.
 

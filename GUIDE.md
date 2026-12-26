@@ -2,7 +2,8 @@
 
 *În română: [CITESTE.md](CITESTE.md).*
 
-A Windows program that reads a car with iDrive 6 (NBT Evo), builds the apps for its head unit and puts them in the My Vehicle menu.
+A Windows program that reads a car with iDrive 5 or iDrive 6 (NBT Evo head unit), builds the apps for it and puts them in the My Vehicle
+menu. Older NBT Evo units with iDrive 4 run a different program, and the apps do not work on them.
 
 ## Starting
 

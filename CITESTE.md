@@ -2,8 +2,8 @@
 
 *In English: [GUIDE.md](GUIDE.md).*
 
-Program pentru Windows care citește o mașină cu iDrive 6 (NBT Evo), compilează aplicațiile pentru navigația ei și le
-pune în meniul My Vehicle.
+Program pentru Windows care citește o mașină cu iDrive 5 sau iDrive 6 (navigație NBT Evo), compilează aplicațiile pentru navigația ei și
+le pune în meniul My Vehicle. NBT Evo mai vechi, cu iDrive 4, are alt program și aplicațiile nu merg pe el.
 
 ## Pornire
 
