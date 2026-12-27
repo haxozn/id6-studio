@@ -2,7 +2,7 @@
 
 **Română** | [English](README.en.md)
 
-<p align="center"><a href="https://www.tiktok.com/@andrei_scornea"><img src="poze/tiktok.png" alt="TikTok: andrei_scornea" height="44"></a>&nbsp;&nbsp;<a href="https://wa.me/40749976115"><img src="poze/whatsapp.png" alt="WhatsApp: 0749 976 115" height="44"></a></p>
+<p align="center"><a href="https://www.tiktok.com/@andrei_scornea"><img src="poze/tiktok.png" alt="TikTok: andrei_scornea" height="44"></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@apexgarajtimisoara"><img src="poze/tiktok-apex.png" alt="TikTok: apexgarajtimisoara" height="44"></a>&nbsp;&nbsp;<a href="https://wa.me/40749976115"><img src="poze/whatsapp.png" alt="WhatsApp: 0749 976 115" height="44"></a></p>
 
 ID6 Studio pune aplicații noi în meniul **My Vehicle** al unui BMW cu iDrive 5 sau iDrive 6 (navigație NBT Evo): turbo, temperaturi, cutia
 automată, DPF, injectoare, cronometru de accelerație, dyno, G-meter. Le instalezi de pe un laptop cu Windows, prin cablul ENET. E gratuit.
@@ -145,7 +145,7 @@ bani.
 - Programul e gratuit și fără garanție. Îl folosești pe răspunderea ta. Nu are nicio legătură cu BMW AG.
 - Prima dată pornești aplicațiile cu mașina parcată. Drag Timer și Dyno se folosesc doar pe drum închis sau pe stand.
 - Când scrii la Issues, nu pune VIN-ul sau parola navigației.
-- Suntem și pe TikTok: [andrei_scornea](https://www.tiktok.com/@andrei_scornea).
+- Suntem și pe TikTok: [andrei_scornea](https://www.tiktok.com/@andrei_scornea) și [apexgarajtimisoara](https://www.tiktok.com/@apexgarajtimisoara).
 
 ## Credite și licență
 

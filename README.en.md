@@ -2,7 +2,7 @@
 
 [Română](README.md) | **English**
 
-<p align="center"><a href="https://www.tiktok.com/@andrei_scornea"><img src="poze/tiktok.png" alt="TikTok: andrei_scornea" height="44"></a>&nbsp;&nbsp;<a href="https://wa.me/40749976115"><img src="poze/en/whatsapp.png" alt="WhatsApp: +40 749 976 115" height="44"></a></p>
+<p align="center"><a href="https://www.tiktok.com/@andrei_scornea"><img src="poze/tiktok.png" alt="TikTok: andrei_scornea" height="44"></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@apexgarajtimisoara"><img src="poze/tiktok-apex.png" alt="TikTok: apexgarajtimisoara" height="44"></a>&nbsp;&nbsp;<a href="https://wa.me/40749976115"><img src="poze/en/whatsapp.png" alt="WhatsApp: +40 749 976 115" height="44"></a></p>
 
 ID6 Studio adds new apps to the **My Vehicle** menu of a BMW with iDrive 5 or iDrive 6 (NBT Evo head unit): turbo, temperatures, automatic
 gearbox, DPF, injectors, drag timer, dyno, G-meter. You install them from a Windows laptop over an ENET cable. It is free.
@@ -145,7 +145,7 @@ installs either.
 - Free software with no warranty. You use it at your own risk. It is not affiliated with BMW AG.
 - Start the apps for the first time with the car parked. Use Drag Timer and Dyno only on a closed road or on a dyno.
 - When you write in Issues, leave out your VIN and the head unit password.
-- We are also on TikTok: [andrei_scornea](https://www.tiktok.com/@andrei_scornea).
+- We are also on TikTok: [andrei_scornea](https://www.tiktok.com/@andrei_scornea) and [apexgarajtimisoara](https://www.tiktok.com/@apexgarajtimisoara).
 
 ## Credits and license
 
