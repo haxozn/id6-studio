@@ -2,7 +2,7 @@
 
 **Română** | [English](README.en.md)
 
-<p align="center"><a href="https://www.tiktok.com/@andrei_scornea"><img src="poze/tiktok.png" alt="TikTok: andrei_scornea" height="44"></a></p>
+<p align="center"><a href="https://www.tiktok.com/@andrei_scornea"><img src="poze/tiktok.png" alt="TikTok: andrei_scornea" height="44"></a>&nbsp;&nbsp;<a href="https://wa.me/40749976115"><img src="poze/whatsapp.png" alt="WhatsApp: 0749 976 115" height="44"></a></p>
 
 ID6 Studio pune aplicații noi în meniul **My Vehicle** al unui BMW cu iDrive 5 sau iDrive 6 (navigație NBT Evo): turbo, temperaturi, cutia
 automată, DPF, injectoare, cronometru de accelerație, dyno, G-meter. Le instalezi de pe un laptop cu Windows, prin cablul ENET. E gratuit.
@@ -18,7 +18,7 @@ instalezi nimic pe laptop.
 
 ## Ce îți trebuie
 
-- BMW cu navigație **NBT Evo** și **iDrive 5 sau iDrive 6**, cu ecran de cel puțin 1280×480.
+- BMW cu navigație **NBT Evo** și **iDrive 5 sau iDrive 6**, cu ecran de cel puțin 1280×480. Ai iDrive 4? Vezi [serviciile](#servicii-contra-cost).
 - Laptop cu Windows 10 sau 11 și cablu **OBD → ENET**. Adaptoarele OBD pe WiFi sau Bluetooth nu merg.
 - **SSH deschis pe navigație.** ID6 Studio nu îl deschide. O faci cu uneltele altor autori,
   [TurboCode ENET Tool](https://turbocode.shop/bmw-remote-enet-tool/) și [Bavarian SSH Client](https://ssh.bavarian-aa.uk/).
@@ -91,7 +91,8 @@ Programul e în **română și în engleză**: butonul RO / EN de sus. Aplicați
 ## Pe ce merge
 
 **Navigații.** Pe NBT Evo, iDrive 5 și iDrive 6 au același firmware, iar din codare se alege doar cum arată meniurile. Aplicațiile sunt deci
-aceleași pe amândouă. NBT Evo mai vechi, cu iDrive 4 (`NBTevo_A` până la `NBTevo_E`), are alt program și nu merge.
+aceleași pe amândouă. NBT Evo mai vechi, cu iDrive 4 (`NBTevo_A` până la `NBTevo_E`), are alt program și nu merge
+decât după [trecerea pe iDrive 6](#servicii-contra-cost).
 
 Studio știe 25 de versiuni de firmware, din 2017 până în 2024. Pe 13 dintre ele, aplicațiile iDriveDeck sunt confirmate pe mașini;
 la celelalte 12 funcțiile de care au nevoie aplicațiile sunt aceleași, dar nu e niciun raport de pe o mașină. Pe o versiune necunoscută, Studio
@@ -121,6 +122,23 @@ nimic. Dacă le încerci, scrie la [Issues](../../issues) motorul, versiunea nav
 5. La **Aplicații** apeși **Instalează**, apoi **Repornește interfața iDrive**.
 
 Ghidul complet: [CITESTE.md](CITESTE.md) (în engleză: [GUIDE.md](GUIDE.md)).
+
+## Servicii contra cost
+
+ID6 Studio rămâne gratuit. Separat de el, AXS&APEX face contra cost:
+
+<table>
+<tr><td><img src="poze/s-idrive6.png" alt="" width="56"></td><td><b>Trecere de la iDrive 4 la iDrive 6</b><br>Flash pe navigația NBT Evo. După trecere merg și aplicațiile de aici.</td></tr>
+<tr><td><img src="poze/s-carplay.png" alt="" width="56"></td><td><b>Activare CarPlay pe iDrive 5 și iDrive 6</b><br>Pe navigațiile NBT Evo.</td></tr>
+</table>
+
+Scrie pe WhatsApp la **[0749 976 115](https://wa.me/40749976115)** modelul, anul și versiunea navigației. Pentru CIC, NBT și EntryNav2, întreabă tot acolo
+ce se poate.
+
+<a href="https://wa.me/40749976115"><img src="poze/whatsapp-qr.png" alt="Cod QR care deschide WhatsApp" width="130"></a>
+
+Android Auto din ID6 Studio (NBT-AAD) nu face parte din servicii: e al lui nanaisu, gratuit, iar licența lui nu permite nici instalarea pe
+bani.
 
 ## Bine de știut
 

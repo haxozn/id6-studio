@@ -2,7 +2,7 @@
 
 [Română](README.md) | **English**
 
-<p align="center"><a href="https://www.tiktok.com/@andrei_scornea"><img src="poze/tiktok.png" alt="TikTok: andrei_scornea" height="44"></a></p>
+<p align="center"><a href="https://www.tiktok.com/@andrei_scornea"><img src="poze/tiktok.png" alt="TikTok: andrei_scornea" height="44"></a>&nbsp;&nbsp;<a href="https://wa.me/40749976115"><img src="poze/en/whatsapp.png" alt="WhatsApp: +40 749 976 115" height="44"></a></p>
 
 ID6 Studio adds new apps to the **My Vehicle** menu of a BMW with iDrive 5 or iDrive 6 (NBT Evo head unit): turbo, temperatures, automatic
 gearbox, DPF, injectors, drag timer, dyno, G-meter. You install them from a Windows laptop over an ENET cable. It is free.
@@ -18,7 +18,8 @@ nothing to install on the laptop.
 
 ## What you need
 
-- A BMW with an **NBT Evo** head unit and **iDrive 5 or iDrive 6**, with a screen of at least 1280×480.
+- A BMW with an **NBT Evo** head unit and **iDrive 5 or iDrive 6**, with a screen of at least 1280×480. On iDrive 4? See the
+  [paid services](#paid-services).
 - A laptop with Windows 10 or 11 and an **OBD → ENET** cable. WiFi and Bluetooth OBD adapters do not work.
 - **SSH opened on the head unit.** ID6 Studio does not open it. You do that with tools by other authors,
   [TurboCode ENET Tool](https://turbocode.shop/bmw-remote-enet-tool/) and [Bavarian SSH Client](https://ssh.bavarian-aa.uk/).
@@ -90,7 +91,8 @@ The program is in **English and Romanian**: the RO / EN button at the top. The i
 ## What it works on
 
 **Head units.** On the NBT Evo, iDrive 5 and iDrive 6 share one firmware, and coding only picks how the menus look. So the apps are the same
-on both. Older NBT Evo units with iDrive 4 (`NBTevo_A` to `NBTevo_E`) run a different program and do not work.
+on both. Older NBT Evo units with iDrive 4 (`NBTevo_A` to `NBTevo_E`) run a different program and do not work
+until they are [moved to iDrive 6](#paid-services).
 
 ID6 Studio knows 25 firmware versions, from 2017 to 2024. On 13 of them the iDriveDeck apps are confirmed in cars; on the other 12
 the functions the apps need are the same, but nobody has reported from a car yet. On an unknown version it compares the functions by itself
@@ -120,6 +122,23 @@ anything on a Toyota Supra. If you try them, tell us in [Issues](../../issues) y
 5. Under **Apps** press **Install**, then **Restart iDrive**.
 
 The whole guide: [GUIDE.md](GUIDE.md).
+
+## Paid services
+
+ID6 Studio stays free. Separately, AXS&APEX does this for a fee:
+
+<table>
+<tr><td><img src="poze/s-idrive6.png" alt="" width="56"></td><td><b>From iDrive 4 to iDrive 6</b><br>A flash of the NBT Evo head unit. After it, the apps here work too.</td></tr>
+<tr><td><img src="poze/s-carplay.png" alt="" width="56"></td><td><b>CarPlay activation on iDrive 5 and iDrive 6</b><br>On NBT Evo head units.</td></tr>
+</table>
+
+Write on WhatsApp to **[+40 749 976 115](https://wa.me/40749976115)** with the model, the year and the head unit version. For CIC, NBT and EntryNav2, ask there
+what can be done.
+
+<a href="https://wa.me/40749976115"><img src="poze/whatsapp-qr.png" alt="QR code that opens WhatsApp" width="130"></a>
+
+The Android Auto in ID6 Studio (NBT-AAD) is not part of these services: it is nanaisu's work, free, and its license does not allow paid
+installs either.
 
 ## Good to know
 
