@@ -128,12 +128,12 @@ Ghidul complet: [CITESTE.md](CITESTE.md) (în engleză: [GUIDE.md](GUIDE.md)).
 ID6 Studio rămâne gratuit. Separat de el, AXS&APEX face contra cost:
 
 <table>
+<tr><td><img src="poze/s-telefon.png" alt="" width="56"></td><td><b>CarPlay și Android Auto pe CIC, NBT și EntryNav2</b><br>Ai altă navigație? Întreabă pe WhatsApp.</td></tr>
 <tr><td><img src="poze/s-idrive6.png" alt="" width="56"></td><td><b>Trecere de la iDrive 4 la iDrive 6</b><br>Flash pe navigația NBT Evo. După trecere merg și aplicațiile de aici.</td></tr>
 <tr><td><img src="poze/s-carplay.png" alt="" width="56"></td><td><b>Activare CarPlay pe iDrive 5 și iDrive 6</b><br>Pe navigațiile NBT Evo.</td></tr>
 </table>
 
-Scrie pe WhatsApp la **[0749 976 115](https://wa.me/40749976115)** modelul, anul și versiunea navigației. Pentru CIC, NBT și EntryNav2, întreabă tot acolo
-ce se poate.
+Scrie pe WhatsApp la **[0749 976 115](https://wa.me/40749976115)** modelul, anul și versiunea navigației.
 
 <a href="https://wa.me/40749976115"><img src="poze/whatsapp-qr.png" alt="Cod QR care deschide WhatsApp" width="130"></a>
 

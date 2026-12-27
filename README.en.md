@@ -128,12 +128,12 @@ The whole guide: [GUIDE.md](GUIDE.md).
 ID6 Studio stays free. Separately, AXS&APEX does this for a fee:
 
 <table>
+<tr><td><img src="poze/s-telefon.png" alt="" width="56"></td><td><b>CarPlay and Android Auto on CIC, NBT and EntryNav2</b><br>Another head unit? Ask on WhatsApp.</td></tr>
 <tr><td><img src="poze/s-idrive6.png" alt="" width="56"></td><td><b>From iDrive 4 to iDrive 6</b><br>A flash of the NBT Evo head unit. After it, the apps here work too.</td></tr>
 <tr><td><img src="poze/s-carplay.png" alt="" width="56"></td><td><b>CarPlay activation on iDrive 5 and iDrive 6</b><br>On NBT Evo head units.</td></tr>
 </table>
 
-Write on WhatsApp to **[+40 749 976 115](https://wa.me/40749976115)** with the model, the year and the head unit version. For CIC, NBT and EntryNav2, ask there
-what can be done.
+Write on WhatsApp to **[+40 749 976 115](https://wa.me/40749976115)** with the model, the year and the head unit version.
 
 <a href="https://wa.me/40749976115"><img src="poze/whatsapp-qr.png" alt="QR code that opens WhatsApp" width="130"></a>
 
