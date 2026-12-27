@@ -14,7 +14,7 @@ gearbox, DPF, injectors, drag timer, dyno, G-meter. You install them from a Wind
 ## Download
 
 Get `ID6-Studio-….zip` from **[Releases](../../releases/latest)**. The apps are already compiled and Python is inside, so there is
-nothing to install on the laptop.
+nothing to install on the laptop. If the list is empty, the first version is coming soon.
 
 ## What you need
 

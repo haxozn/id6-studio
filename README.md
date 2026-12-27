@@ -14,7 +14,7 @@ automată, DPF, injectoare, cronometru de accelerație, dyno, G-meter. Le instal
 ## Descărcare
 
 Din **[Releases](../../releases/latest)** iei `ID6-Studio-….zip`. Aplicațiile sunt gata compilate și Python e înăuntru, deci nu
-instalezi nimic pe laptop.
+instalezi nimic pe laptop. Dacă lista e goală, prima versiune apare în curând.
 
 ## Ce îți trebuie
 
